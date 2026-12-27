@@ -1,0 +1,9 @@
+{
+  "name": "tripsplit-live",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node test.cjs"
+  }
+}
